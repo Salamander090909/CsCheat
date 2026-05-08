@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS Cheat — AI Trigger Bot for Counter-Strike 2</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">
+    <svg class="logo-icon" viewBox="0 0 64 46" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="19" aria-hidden="true">
+      <rect x="0"  y="0"  width="30" height="11" fill="#A83232"/>
+      <rect x="0"  y="0"  width="11" height="46" fill="#A83232"/>
+      <rect x="0"  y="35" width="30" height="11" fill="#A83232"/>
+      <rect x="34" y="0"  width="30" height="11" fill="#F0EDE6"/>
+      <rect x="53" y="0"  width="11" height="46" fill="#F0EDE6"/>
+      <rect x="34" y="35" width="30" height="11" fill="#F0EDE6"/>
+    </svg>
+    CS Cheat
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul id="navList">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="https://discord.gg/7D8bUETB" class="nav-discord" target="_blank" rel="noopener">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.03.056a19.9 19.9 0 0 0 5.993 3.03.077.077 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+      Discord
+    </a></li>
+    <li><a href="#pricing" class="nav-cta">Buy Now</a></li>
+  </ul>
+</nav>
+
+<!-- STATUS STRIP -->
+<div class="status-strip">
+  <span class="status-dot"></span>
+  <strong>UNDETECTED</strong>
+  <span class="status-sep">·</span>
+  <span>0 bans reported across all users</span>
+  <span class="status-sep">·</span>
+  <span>Last verified May 8, 2026</span>
+  <span class="status-sep">·</span>
+  <a href="https://discord.gg/7D8bUETB" class="status-discord" target="_blank" rel="noopener">Report an issue on Discord</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="badge">CS2 · AI Powered · Visual Only</div>
+  <h1>The most <span class="accent">precise</span> trigger bot for Counter-Strike 2</h1>
+  <p class="hero-sub">
+    YOLOv11 model trained on CS2 players. Fires automatically when an enemy
+    covers your crosshair — no memory reads, no DLL injection.
+  </p>
+  <div class="btn-group">
+    <a href="#pricing" class="btn btn-primary">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+        <path d="M2 17l10 5 10-5"/>
+        <path d="M2 12l10 5 10-5"/>
+      </svg>
+      Download Now
+    </a>
+    <a href="#features" class="btn btn-outline">See All Features →</a>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat">
+    <div class="stat-num">&lt;1ms</div>
+    <div class="stat-label">Trigger Latency</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">YOLOv11</div>
+    <div class="stat-label">AI Model</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num" data-target="100">100%</div>
+    <div class="stat-label">Visual Only, No Memory Reads</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">ONNX</div>
+    <div class="stat-label">Inference Engine</div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-label reveal">Features</div>
+  <div class="section-title reveal">Everything you need. Nothing you don't.</div>
+  <p class="section-sub reveal">Lightweight, effective and configurable. Built for performance on RTX cards.</p>
+  <div class="features-grid">
+
+    <div class="feature-card">
+      <span class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/></svg>
+      </span>
+      <h3>YOLOv11 Detection</h3>
+      <p>Trained on thousands of CS2 frames. Distinguishes CT from T, head from body, and live players from dead ones.</p>
+    </div>
+
+    <div class="feature-card">
+      <span class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </span>
+      <h3>Precise Trigger Logic</h3>
+      <p>Fires only when an enemy box overlaps your crosshair. Configurable hitbox scale and Y offset for pixel level precision.</p>
+    </div>
+
+    <div class="feature-card">
+      <span class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </span>
+      <h3>Team Filtering</h3>
+      <p>Choose CT or T side — the bot automatically skips teammates and shoots only enemies.</p>
+    </div>
+
+    <div class="feature-card">
+      <span class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </span>
+      <h3>Burst Fire Control</h3>
+      <p>Set burst size, delay between shots within a burst, and delay between bursts. Makes the trigger feel natural.</p>
+    </div>
+
+    <div class="feature-card">
+      <span class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+      </span>
+      <h3>Live Tuning Panel</h3>
+      <p>A graphical Tk window opens on startup. Adjust everything in real time without restarting — saved automatically to <code>config.json</code>.</p>
+    </div>
+
+    <div class="feature-card">
+      <span class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+      </span>
+      <h3>Detection Overlay</h3>
+      <p>Optional transparent overlay showing what the bot sees in real time — perfect for dialing in settings.</p>
+    </div>
+
+    <div class="feature-card">
+      <span class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </span>
+      <h3>Aim Assist (Optional)</h3>
+      <p>Smooth aim assist with configurable smoothing factor, sensitivity and FOV. Toggle it on or off with one click.</p>
+    </div>
+
+    <div class="feature-card">
+      <span class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 13 9 20 9"/><polyline points="11 22 11 15 4 15"/><path d="M3 3l18 18"/></svg>
+      </span>
+      <h3>ONNX Runtime, No TensorRT Needed</h3>
+      <p>Runs directly via ONNX Runtime. No manual TensorRT setup required. Just <code>pip install</code> and go.</p>
+    </div>
+
+    <div class="feature-card">
+      <span class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      </span>
+      <h3>No Memory Reads</h3>
+      <p>Only reads the screen via DXGI Desktop Duplication — exactly like a screen recorder. No process injection.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="section-label reveal">Get Started</div>
+  <div class="section-title reveal">Up and running in minutes</div>
+  <p class="section-sub reveal">Simple setup — no advanced configuration required.</p>
+  <div class="steps">
+    <div class="step">
+      <span class="step-num">Step 01</span>
+      <h3>Download and Install</h3>
+      <p>Extract the zip and run <code>pip install -r requirements.txt</code>. Python 3.11 and an NVIDIA GPU are all you need.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">Step 02</span>
+      <h3>Launch the Bot</h3>
+      <p>Run <code>python main.py</code>. The tuning panel and overlay open automatically.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">Step 03</span>
+      <h3>Pick Your Side and Tune</h3>
+      <p>Set your team (CT or T), then adjust hitbox size and burst settings in the live panel.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">Step 04</span>
+      <h3>Toggle with F2</h3>
+      <p>Press <strong>F2</strong> to enable or disable the bot while in game. <strong>F9</strong> exits.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS -->
+<section id="specs">
+  <div class="section-label reveal">Requirements</div>
+  <div class="section-title reveal">Technical Specifications</div>
+  <p class="section-sub reveal">Optimized for modern RTX cards. Works from the RTX 3000 series and up.</p>
+  <div class="specs-grid">
+
+    <div class="spec-group reveal">
+      <div class="spec-group-header">System</div>
+      <div class="spec-row"><span class="spec-key">OS</span><span class="spec-val">Windows 10 or 11</span></div>
+      <div class="spec-row"><span class="spec-key">Python</span><span class="spec-val">3.11+</span></div>
+      <div class="spec-row"><span class="spec-key">GPU</span><span class="spec-val">NVIDIA RTX</span></div>
+      <div class="spec-row"><span class="spec-key">RAM</span><span class="spec-val">8 GB+</span></div>
+    </div>
+
+    <div class="spec-group reveal">
+      <div class="spec-group-header">AI Model</div>
+      <div class="spec-row"><span class="spec-key">Architecture</span><span class="spec-val">YOLOv11</span></div>
+      <div class="spec-row"><span class="spec-key">Format</span><span class="spec-val">ONNX</span></div>
+      <div class="spec-row"><span class="spec-key">Classes</span><span class="spec-val">5 (CT/T head and body, Dead)</span></div>
+      <div class="spec-row"><span class="spec-key">Capture Region</span><span class="spec-val">640×640 px</span></div>
+    </div>
+
+    <div class="spec-group reveal">
+      <div class="spec-group-header">Configuration</div>
+      <div class="spec-row"><span class="spec-key">Storage</span><span class="spec-val good">JSON + GUI</span></div>
+      <div class="spec-row"><span class="spec-key">Live Tuning</span><span class="spec-val good">Yes</span></div>
+      <div class="spec-row"><span class="spec-key">Presets</span><span class="spec-val good">Save and Load</span></div>
+      <div class="spec-row"><span class="spec-key">Overlay</span><span class="spec-val good">On or Off</span></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="section-label reveal">Pricing</div>
+  <div class="section-title reveal">Choose Your License</div>
+  <p class="section-sub reveal">Simple pricing. No subscription you forget to cancel.</p>
+  <div class="pricing-grid">
+
+    <div class="plan reveal">
+      <div class="plan-name">Trial</div>
+      <div class="plan-price"><sup>$</sup>1<span style="font-size:1.4rem;letter-spacing:0">.90</span></div>
+      <div class="plan-period">3 day access</div>
+      <hr class="plan-divider" />
+      <ul class="plan-features">
+        <li>YOLOv11 ONNX model</li>
+        <li>Trigger bot with burst control</li>
+        <li>Live tuning panel</li>
+        <li>Team filtering (CT or T)</li>
+        <li class="no">Aim assist</li>
+        <li class="no">Detection overlay</li>
+        <li class="no">Future updates</li>
+      </ul>
+      <button class="btn btn-outline btn-full" data-plan="Trial" data-price="$1.90" data-period="3 day access">Start Trial</button>
+      <p class="plan-guarantee">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Full refund if malware is found
+      </p>
+    </div>
+
+    <div class="plan popular reveal">
+      <div class="popular-badge">Recommended</div>
+      <div class="plan-name">Pro</div>
+      <div class="plan-price"><sup>$</sup>10</div>
+      <div class="plan-period">Lifetime license</div>
+      <hr class="plan-divider" />
+      <ul class="plan-features">
+        <li>YOLOv11 ONNX model</li>
+        <li>Trigger bot with burst control</li>
+        <li>Live tuning panel</li>
+        <li>Team filtering (CT or T)</li>
+        <li>Aim assist</li>
+        <li>Detection overlay</li>
+        <li>Future updates</li>
+      </ul>
+      <button class="btn btn-primary btn-full" data-plan="Pro" data-price="$10" data-period="Lifetime license">Get Pro</button>
+      <p class="plan-guarantee">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Full refund if malware is found
+      </p>
+    </div>
+
+  </div>
+
+  <div class="pricing-guarantee reveal">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+    <div>
+      <strong>100% Virus-Free Guarantee</strong>
+      <p>If our software is ever found to contain malware or a virus, you get a full refund — no questions asked. Every release is scanned and verified before distribution.</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-label reveal">FAQ</div>
+  <div class="section-title reveal">Common Questions</div>
+  <div class="faq-list">
+
+    <details class="reveal">
+      <summary>Does this work with my GPU?</summary>
+      <div class="faq-body">
+        The bot runs via ONNX Runtime and works on all NVIDIA RTX cards. The RTX 3000 series or newer is recommended. AMD GPUs are not officially supported.
+      </div>
+    </details>
+
+    <details class="reveal">
+      <summary>Do I need any special drivers or libraries?</summary>
+      <div class="faq-body">
+        You need Python 3.11 or newer, an NVIDIA GPU with up to date drivers, and the packages in <code>requirements.txt</code> — installed with one command. No manual TensorRT setup required.
+      </div>
+    </details>
+
+    <details class="reveal">
+      <summary>Will this get detected by VAC or Easy Anti Cheat?</summary>
+      <div class="faq-body">
+        The bot only reads the screen via Windows DXGI — exactly like a screen recorder does. There are no memory reads and no process injection. Detection risk is lower than traditional cheats, but no one can guarantee 100% safety. Use at your own risk.
+      </div>
+    </details>
+
+    <details class="reveal">
+      <summary>Can I train my own model?</summary>
+      <div class="faq-body">
+        Yes. The Pro license includes <code>train.py</code>, which fine tunes YOLOv11 on your own Roboflow dataset and exports to ONNX.
+      </div>
+    </details>
+
+    <details class="reveal">
+      <summary>What happens when CS2 gets an update?</summary>
+      <div class="faq-body">
+        The Pro license includes future updates — including any model changes needed after CS2 patches.
+      </div>
+    </details>
+
+    <details class="reveal">
+      <summary>What if the software contains a virus?</summary>
+      <div class="faq-body">
+        You get a full refund, no questions asked. Every release is scanned before distribution and the source code is available for you to inspect. If you ever find anything suspicious, contact us on <a href="https://discord.gg/7D8bUETB" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">Discord</a> and we will resolve it immediately.
+      </div>
+    </details>
+
+    <details class="reveal">
+      <summary>What payment methods do you accept?</summary>
+      <div class="faq-body">
+        We accept PayPal only. You receive a download link by email immediately after purchase.
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner reveal">
+  <div class="cta-banner-text">
+    <h2>Ready to try it?</h2>
+    <p>Download now and be up and running in under 5 minutes.</p>
+  </div>
+  <a href="#pricing" class="btn btn-primary" style="white-space:nowrap;flex-shrink:0;">
+    See Pricing →
+  </a>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <span class="modal-plan-tag" id="modalPlanTag">Pro</span>
+    <h2 id="modalTitle">Complete Your Purchase</h2>
+    <p class="modal-price" id="modalPrice">Lifetime license — <strong>$44</strong></p>
+    <span class="modal-methods-label">Pay with</span>
+    <div class="modal-methods">
+      <a
+        id="paypalBtn"
+        href="#"
+        class="pay-btn pay-btn-paypal"
+        target="_blank"
+        rel="noopener"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.26-.93 4.778-4.005 7.201-9.138 7.201h-2.19a.563.563 0 0 0-.556.479l-1.187 7.527h-.506l-.24 1.516a.56.56 0 0 0 .554.647h3.882c.46 0 .85-.334.922-.788.06-.26.76-4.852.816-5.09a.932.932 0 0 1 .923-.788h.58c3.76 0 6.705-1.528 7.565-5.946.36-1.847.174-3.388-.777-4.477z"/>
+        </svg>
+        Pay with PayPal
+      </a>
+    </div>
+    <p class="modal-note" id="modalNote">You will receive a download link by email right after payment.</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#" class="logo">
+    <svg class="logo-icon" viewBox="0 0 64 46" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="19" aria-hidden="true">
+      <rect x="0"  y="0"  width="30" height="11" fill="#A83232"/>
+      <rect x="0"  y="0"  width="11" height="46" fill="#A83232"/>
+      <rect x="0"  y="35" width="30" height="11" fill="#A83232"/>
+      <rect x="34" y="0"  width="30" height="11" fill="#F0EDE6"/>
+      <rect x="53" y="0"  width="11" height="46" fill="#F0EDE6"/>
+      <rect x="34" y="35" width="30" height="11" fill="#F0EDE6"/>
+    </svg>
+    CS Cheat
+  </a>
+  <div class="footer-links">
+    <a href="https://discord.gg/7D8bUETB" target="_blank" rel="noopener" class="footer-discord">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.03.056a19.9 19.9 0 0 0 5.993 3.03.077.077 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+      Discord
+    </a>
+  </div>
+  <p>For personal and educational use only. Do not use in matchmaking.</p>
+  <p>© 2026 CS Cheat</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
